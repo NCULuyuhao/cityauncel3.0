@@ -1,0 +1,26 @@
+<!--
+  CityAuncel maintainability notes
+  檔案用途：index.html 屬於 CityAuncel 系統程式碼，維護時請保留原有功能並同步檢查相依流程。
+  維護重點：此檔是前端入口 HTML，通常只需維護 meta、icon 與 root 容器。
+-->
+
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6efe0" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="淺山守望者" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>淺山守望者</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
