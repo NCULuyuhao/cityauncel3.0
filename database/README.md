@@ -1,9 +1,9 @@
 # CityAuncel database
 
-正式部署新版多教師 / admin / 班級隔離系統時，請使用：
+以下為空白開發環境的重建腳本。下載試跑請依根目錄 README，不必手動執行。
 
 ```sql
-cityauncel_database_rebuild_multi_teacher_admin_clean.sql
+cityauncel3_0_clean_rebuild_checked.sql
 ```
 
 這份檔案會直接重建乾淨新版資料庫，不保留舊資料，並建立：
